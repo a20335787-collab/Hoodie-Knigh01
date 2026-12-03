@@ -1,0 +1,6 @@
+{
+  "name": "Hoodie Knight: Valley Odyssey",
+  "description": "A smooth 2D pixel-art action platformer in forced automatic landscape mode featuring lush valleys, question blocks, coins, and skeleton warriors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
